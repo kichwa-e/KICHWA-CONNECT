@@ -130,7 +130,7 @@ function PageTransition({ children }: { children: React.ReactNode }) {
 function Dashboard() {
   return (
     <PageTransition>
-      <div className="flex-1 flex flex-col pt-8 pb-12">
+      <div className="dashboard-page flex-1 flex flex-col pt-8 pb-12">
         {/* Hero Section */}
         <div className="relative mb-16 sm:mb-24">
           <h1 className="text-6xl sm:text-[140px] md:text-[180px] leading-[0.85] font-serif font-black uppercase -ml-1 sm:-ml-2 tracking-tighter text-base-text">
