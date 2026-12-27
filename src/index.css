@@ -12,3 +12,8 @@
   --color-card-light: #E8E2D9;
   --color-card-dark: #2D2A26;
 }
+
+/* Brighter primary accent, scoped to the Dashboard page only */
+.dashboard-page {
+  --color-primary: #FF5C33;
+}
